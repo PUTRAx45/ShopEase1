@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">ShopEase</string>
+    <!--  Login  -->
+    <string name="login_title">ShopEase</string>
+    <string name="hint_username">Masukkan username</string>
+    <string name="hint_password">Masukkan password</string>
+    <string name="btn_login">Masuk</string>
+    <string name="demo_credentials">Demo: username: emilys | password: emilyspass</string>
+    <string name="login_failed">Login gagal. Periksa username dan password.</string>
+    <string name="login_success">Login berhasil!</string>
+    <string name="loading">Memuat...</string>
+    <!--  Product List  -->
+    <string name="title_product_list">Produk</string>
+    <string name="search_hint">Cari produk...</string>
+    <string name="add_to_cart">Tambah ke Keranjang</string>
+    <string name="no_products">Produk tidak ditemukan</string>
+    <string name="filter">Filter</string>
+    <string name="sort">Urutkan</string>
+    <!--  Detail  -->
+    <string name="title_detail">Detail Produk</string>
+    <string name="btn_add_to_cart">Tambah ke Keranjang</string>
+    <string name="btn_buy_now">Beli Sekarang</string>
+    <string name="stock">Stok: %d</string>
+    <string name="rating">Rating: %s (%d ulasan)</string>
+    <string name="description">Deskripsi</string>
+    <string name="added_to_cart">Ditambahkan ke keranjang!</string>
+    <!--  Cart  -->
+    <string name="title_cart">Keranjang</string>
+    <string name="cart_empty">Keranjang kosong</string>
+    <string name="total">Total:</string>
+    <string name="btn_checkout">Checkout</string>
+    <string name="remove_item">Hapus</string>
+    <string name="item_removed">Item dihapus dari keranjang</string>
+    <string name="checkout_success">Checkout berhasil! Terima kasih.</string>
+    <!--  Common  -->
+    <string name="error_network">Gagal memuat data. Periksa koneksi internet.</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="logout">Keluar</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Batal</string>
+    <string name="price_format">Rp %,.0f</string>
+</resources>

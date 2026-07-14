@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="200dp"
+    android:viewportWidth="400"
+    android:viewportHeight="200">
+
+    <!-- Lapisan belakang: ungu terang -->
+    <path android:pathData="M0,60 C60,20 120,90 200,55 C280,20 340,70 400,40 L400,0 L0,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:angle="90"
+                android:startColor="#B9A9FF"
+                android:endColor="#8E7CF0" />
+        </aapt:attr>
+    </path>
+
+    <!-- Lapisan tengah: ungu sedang -->
+    <path android:pathData="M0,100 C70,60 140,120 200,90 C270,55 330,110 400,80 L400,0 L0,0 Z"
+        android:fillAlpha="0.85">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:angle="90"
+                android:startColor="#7C6FE0"
+                android:endColor="#5A5BD6" />
+        </aapt:attr>
+    </path>
+
+    <!-- Lapisan depan: ungu kebiruan gelap -->
+    <path android:pathData="M0,140 C65,105 135,155 200,130 C275,100 325,150 400,120 L400,0 L0,0 Z"
+        android:fillAlpha="0.9">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:angle="90"
+                android:startColor="#4C3FC7"
+                android:endColor="#3648B8" />
+        </aapt:attr>
+    </path>
+
+</vector>

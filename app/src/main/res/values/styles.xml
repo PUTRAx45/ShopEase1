@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="RoundedImageStyle">
+        <item name="android:scaleType">centerCrop</item>
+        <item name="android:background">@drawable/bg_image_placeholder</item>
+    </style>
+</resources>

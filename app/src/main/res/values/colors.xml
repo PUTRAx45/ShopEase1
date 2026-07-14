@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- WARNA UTAMA -->
+    <color name="primary">#6C5CE7</color>
+    <color name="primary_dark">#4A3ABF</color>
+    <color name="primary_light">#A29BFE</color>
+    <color name="primary_ultra_light">#E8E4FF</color>
+
+    <!-- BACKGROUND & SURFACE -->
+    <color name="background">#EDE9FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F3FF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- TEKS -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B6B8A</color>
+    <color name="text_hint">#B0ABCC</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- AKSEN & UI -->
+    <color name="price_color">#6C5CE7</color>
+    <color name="star_color">#FDCB6E</color>
+    <color name="badge_color">#6C5CE7</color>
+    <color name="search_background">#F0EEFF</color>
+    <color name="divider">#E8E4FF</color>
+    <color name="ripple">#206C5CE7</color>
+
+    <!-- KATEGORI TAB -->
+    <color name="tab_selected_bg">#6C5CE7</color>
+    <color name="tab_selected_text">#FFFFFF</color>
+    <color name="tab_unselected_bg">#F0EEFF</color>
+    <color name="tab_unselected_text">#6C5CE7</color>
+
+    <!-- STATUS BAR & NAVIGASI -->
+    <color name="status_bar">#5A4BD1</color>
+    <color name="navigation_bar">#EDE9FF</color>
+
+    <!-- CART -->
+    <color name="cart_button">#6C5CE7</color>
+    <color name="cart_badge">#FF4757</color>
+
+    <!-- STATUS & FEEDBACK -->
+    <color name="on_surface">#1A1A2E</color>
+    <color name="accent_light_purple">#E8E4FF</color>
+    <color name="success">#00B894</color>
+    <color name="error">#FF4757</color>
+    <color name="warning">#FDCB6E</color>
+
+    <!-- WARNA STANDAR -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+</resources>

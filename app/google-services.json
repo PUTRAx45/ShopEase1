@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "198178808584",
+    "project_id": "e-comerce-rakyat-id",
+    "storage_bucket": "e-comerce-rakyat-id.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:198178808584:android:e7ae071f97042bf90ec2bd",
+        "android_client_info": {
+          "package_name": "com.kampus.ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU1_q5RZjksdfLIzDzLmTw1mg4aRrKvk0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
