@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="AppInsightsSettings">
+    <option name="selectedTabId" value="Firebase Crashlytics" />
     <option name="tabSettings">
       <map>
         <entry key="Firebase Crashlytics">
@@ -8,7 +9,7 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="com.kampus.ecommerce" />
+                  <option name="appId" value="E_comerce_rakyat.id" />
                   <option name="mobileSdkAppId" value="1:198178808584:android:e7ae071f97042bf90ec2bd" />
                   <option name="projectId" value="e-comerce-rakyat-id" />
                   <option name="projectNumber" value="198178808584" />
