@@ -38,5 +38,10 @@
     <string name="logout">Keluar</string>
     <string name="ok">OK</string>
     <string name="cancel">Batal</string>
+
     <string name="price_format">Rp %,.0f</string>
+    <string name="default_web_client_id">ISI_DARI_google-services.json</string>
+    <string name="facebook_app_id">ISI_APP_ID_FACEBOOK</string>
+    <string name="fb_login_protocol_scheme">fbISI_APP_ID_FACEBOOK</string>
+    <string name="facebook_client_token">ISI_CLIENT_TOKEN_FACEBOOK</string>
 </resources>
